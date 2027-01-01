@@ -1,2 +1,3 @@
-# mhd-studio-portfolio
-MHD Studio — selected original thumbnail concepts and digital design portfolio.
+# MHD Studio
+
+Static website, portfolio and project desk. The service catalog is stored in services.js; quote estimates and form handling are implemented in studio.js. The project is published via GitHub Pages from main. All gallery entries and tools are original demonstrations, not client commissions. No third-party analytics, payments, or secrets are embedded. Project requests are submitted through a verified public Google Form linked to a private response sheet. Only non-sensitive selections/estimate are prefilled in the Google Form URL. Name, email and description remain local unless the visitor copies them into Google Forms or initiates email. Local brief export is available.

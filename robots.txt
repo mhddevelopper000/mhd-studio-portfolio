@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mhddevelopper000.github.io/mhd-studio-portfolio/sitemap.xml
